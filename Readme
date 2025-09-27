@@ -1,0 +1,124 @@
+# E-commerce Sales Dashboard
+
+## Project Overview
+This project is a **Power BI sales dashboard** designed to analyze the performance of an e-commerce business. Using a **large-scale sales dataset (~100,000 rows)**, I simulated a **realistic business scenario** to explore revenue trends, customer behavior, and product performance. The dashboard provides actionable insights that can help management make informed decisions to optimize sales and marketing strategies.
+
+> Note: The dataset is **fictional**, but the analysis mimics real-world business analytics tasks.
+
+---
+
+## Business Objective
+E-commerce companies often face questions like:  
+- Which products generate the most revenue?  
+- Which product categories should be prioritized for promotions?  
+- Which cities or regions contribute the highest sales?  
+
+The goal of this project is to **answer these business questions** by creating an interactive and insightful dashboard.
+
+---
+
+## Tools & Technologies
+- **Power BI:** For building dynamic and interactive dashboards.  
+- **Excel / CSV:** For data preparation and cleaning.  
+- **Data Cleaning & Transformation:** Handled missing values, standardized categories, and created calculated metrics.
+
+---
+
+## Dataset
+- **Source:** Sample e-commerce sales dataset (fictional).  
+- **Rows:** ~100,000  
+- **Additional Sheets:**  
+  - **Calendar sheet:** Contains date-related information for time intelligence calculations.  
+  - **Location sheet:** Contains latitude, longitude, and state names for mapping and geographical analysis.  
+
+<details>
+<summary>Columns in Dataset (click to expand)</summary>
+
+- customer_id  
+- customer_first_name  
+- customer_last_name  
+- category_name  
+- product_name  
+- customer_segment  
+- customer_city  
+- customer_state  
+- customer_country  
+- customer_region  
+- delivery_status  
+- order_date  
+- order_id  
+- ship_date  
+- shipping_type  
+- days_for_shipment_scheduled  
+- days_for_shipment_real  
+- order_item_discount  
+- sales_per_order  
+- order_quantity  
+- profit_per_order
+
+</details>
+
+> Note: This large dataset allows simulation of a real-world e-commerce business scenario, including detailed customer, product, and location-level analysis.
+
+---
+
+## Dashboard Features
+1. **Category Performance:**  
+   - Bar charts showing revenue contribution by category.  
+   - Identifies high-performing and underperforming categories.  
+
+2. **Top Products Analysis:**  
+   - Tables and visuals highlighting best-selling products.  
+   - Helps prioritize products for promotions or inventory planning.  
+
+3. **Customer Insights:**  
+   - Scatter chart showing top-performing cities.  
+   - Analysis of Shipping types to understand customer preferences.  
+
+4. **Key Performance Indicators (KPIs):**  
+   - Total revenue, average order value, and top-selling products.  
+   - Provides a quick overview of business performance at a glance.  
+
+---
+
+## Key Insights
+- **Top-performing products (by YTD sales):**
+  1. Staples  
+  2. Staple Envelope  
+  3. KI Adjustable-Height Table  
+  4. Easy-Staple Paper  
+  5. Avery Non-Stick Binders  
+
+- **City-wise contribution:** Certain cities consistently generated higher sales, suggesting potential targets for marketing campaigns.  
+- **Sales patterns:** Promotional periods (simulated) significantly boosted revenue, highlighting the impact of targeted campaigns.
+
+---
+
+## Challenges & Learnings
+- Worked with a large dataset (~100,000 rows) and still created meaningful insights.  
+- Learned to **design a dashboard that communicates insights effectively**.  
+- Gained hands-on experience in **data cleaning, transformation, and visualization** using Power BI.  
+- Learned to simulate **real-world business scenarios** using fictional data.
+
+---
+
+## How to Use
+1. Clone the repository.  
+2. Open the Power BI file (`sales dashboard-powerBi.pbix`) in Power BI Desktop.  
+3. Explore the interactive visuals, filters, and slicers to analyze sales trends and insights.
+
+---
+
+## Project Outcome
+This project demonstrates the ability to **turn raw data into actionable insights** through visualization and analysis. It simulates a **real-world business scenario**, showcasing skills relevant for business intelligence and data analyst roles.
+
+---
+
+## Screenshots
+
+![E-Commerce Sales Dashboard](images/E-Commerce-sales-dashboard.jpg)
+
+---
+
+**Author:** Sofiya Begum  
+**GitHub:** [https://github.com/Sofiya1-4](https://github.com/Sofiya1-4)
